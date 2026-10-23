@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://luizchaos.github.io/"><img src="https://img.shields.io/badge/Portfolio-luizchaos.github.io-2c5364?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:luizchaos@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://www.linkedin.com/in/luiz-henrique-t-carvalho/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Recife%2C%20Brazil-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Recife, Brazil" />
@@ -34,6 +35,7 @@ name: Luiz Henrique Teixeira Carvalho
 role: Senior Software Engineer
 focus: [Backend, Microservices, Distributed Systems, Kubernetes, DevOps]
 location: Recife, Pernambuco, Brazil
+website: https://luizchaos.github.io/
 languages: { portuguese: native, english: advanced }
 currently: Software Engineer @ CESAR, working on Lenovo global platforms
 ```
@@ -247,9 +249,10 @@ currently: Software Engineer @ CESAR, working on Lenovo global platforms
 
 ## 🤝 Let's Connect
 
-I'm always happy to talk about **backend architecture, Kubernetes, distributed systems** or new opportunities.
+I'm always happy to talk about **backend architecture, Kubernetes, distributed systems** or new opportunities. Check out my portfolio at **[luizchaos.github.io](https://luizchaos.github.io/)**.
 
 <p align="center">
+  <a href="https://luizchaos.github.io/"><img src="https://img.shields.io/badge/Visit%20my%20Portfolio-2c5364?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:luizchaos@gmail.com"><img src="https://img.shields.io/badge/Email%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/luiz-henrique-t-carvalho/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>

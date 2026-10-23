@@ -14,7 +14,7 @@
   <a href="mailto:luizchaos@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://www.linkedin.com/in/luiz-henrique-t-carvalho/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Recife%2C%20Brazil-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Recife, Brazil" />
-  <img src="https://komarev.com/ghpvc/?username=luizchaos&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://hits.sh/github.com/luizchaos/"><img src="https://hits.sh/github.com/luizchaos.svg?style=for-the-badge&label=PROFILE%20VIEWS&color=2c5364&labelColor=1f2937" alt="Profile views" /></a>
 </p>
 
 ---

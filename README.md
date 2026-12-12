@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://luizchaos.github.io/"><img src="https://img.shields.io/badge/Portfolio-luizchaos.github.io-2c5364?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:luizchaos@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="mailto:luizhtcarvalho.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://www.linkedin.com/in/luiz-henrique-t-carvalho/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Recife%2C%20Brazil-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Recife, Brazil" />
   <a href="https://hits.sh/github.com/luizchaos/"><img src="https://hits.sh/github.com/luizchaos.svg?style=for-the-badge&label=PROFILE%20VIEWS&color=2c5364&labelColor=1f2937" alt="Profile views" /></a>
@@ -253,7 +253,7 @@ I'm always happy to talk about **backend architecture, Kubernetes, distributed s
 
 <p align="center">
   <a href="https://luizchaos.github.io/"><img src="https://img.shields.io/badge/Visit%20my%20Portfolio-2c5364?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:luizchaos@gmail.com"><img src="https://img.shields.io/badge/Email%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:luizhtcarvalho.dev@gmail.com"><img src="https://img.shields.io/badge/Email%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/luiz-henrique-t-carvalho/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
